@@ -10,8 +10,8 @@ Format nowych wpisów: `data | pozycja | typ | hasło`
 
 ## Stan cyklu
 
-Ostatni opublikowany wpis w nowym systemie A–F: **2026-11-26 | A | DID YOU KNOW? | TURKEY**
-→ Następny „nowy tydzień” = **tydzień 1 cyklu** (wtorek F → środa E → czwartek D).
+Ostatni opublikowany wpis w nowym systemie A–F: **2026-12-03 | D | QUOTE OF THE DAY | You must do the thing you think you cannot do.**
+→ Następny „nowy tydzień” = **tydzień 2 cyklu** (wtorek C → środa B → czwartek A).
 
 Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się nowy cykl.
 
@@ -30,11 +30,13 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - get the ball rolling
 - heads-up
 - hit the road
+- impulse buy
 - I'm on it
 - learn the ropes
 - leftovers
 - no big deal
 - no-brainer
+- on repeat
 - on the fence
 - that works for me
 
@@ -42,6 +44,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - A small leak will sink a great ship. (Benjamin Franklin)
 - Small steps every day.
 - Use what you know.
+- You must do the thing you think you cannot do. (Eleanor Roosevelt)
 
 **Tematy DID YOU KNOW?**
 - Venus – dzień na Wenus jest dłuższy niż rok
@@ -62,6 +65,9 @@ data | pozycja | typ | hasło
 2026-11-24 | C | IDIOM OF THE DAY | break the bank
 2026-11-25 | B | IDIOM OF THE DAY | hit the road
 2026-11-26 | A | DID YOU KNOW? | TURKEY
+2026-12-01 | F | WORD OF THE DAY | impulse buy
+2026-12-02 | E | WORD OF THE DAY | on repeat
+2026-12-03 | D | QUOTE OF THE DAY | You must do the thing you think you cannot do.
 
 ---
 
