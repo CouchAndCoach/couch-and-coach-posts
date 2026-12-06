@@ -10,8 +10,8 @@ Format nowych wpisów: `data | pozycja | typ | hasło`
 
 ## Stan cyklu
 
-Ostatni opublikowany wpis w nowym systemie A–F: **2026-12-03 | D | QUOTE OF THE DAY | You must do the thing you think you cannot do.**
-→ Następny „nowy tydzień” = **tydzień 2 cyklu** (wtorek C → środa B → czwartek A).
+Ostatni wpis w nowym systemie A–F: **2026-12-10 | A | DID YOU KNOW? | HUMAN**
+→ Następny „nowy tydzień” = **tydzień 1 cyklu** (wtorek F → środa E → czwartek D).
 
 Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się nowy cykl.
 
@@ -26,7 +26,9 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - buzzword
 - break even
 - call it a day
+- come a long way
 - dip
+- get into the spirit
 - get the ball rolling
 - heads-up
 - hit the road
@@ -52,6 +54,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - ośmiornice mają trzy serca
 - banany są jagodami, truskawki nie
 - TURKEY – indyk nazwany od Turcji (pomyłka z perliczką; polski „indyk” od Indii)
+- HUMAN – prastary rdzeń znaczył „istota ziemska” (Cambridge Word of the Year 2026)
 
 ---
 
@@ -68,6 +71,9 @@ data | pozycja | typ | hasło
 2026-12-01 | F | WORD OF THE DAY | impulse buy
 2026-12-02 | E | WORD OF THE DAY | on repeat
 2026-12-03 | D | QUOTE OF THE DAY | You must do the thing you think you cannot do.
+2026-12-08 | C | IDIOM OF THE DAY | come a long way
+2026-12-09 | B | IDIOM OF THE DAY | get into the spirit
+2026-12-10 | A | DID YOU KNOW? | HUMAN
 
 ---
 
