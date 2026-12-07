@@ -37,7 +37,7 @@ Wyjaśnienia po polsku, przykłady po angielsku (AmE) z polskim tłumaczeniem, n
 - x: maks. 280 znaków łącznie, 1 przykład, 1–2 hashtagi.
 - linkedin: perspektywa zawodowa, przykład z pracy, 3–5 hashtagów, mało emoji.
 - QUOTE i DID YOU KNOW?: zamiast przykładów krótki komentarz i pytanie do odbiorców.
-- Czwartkowy post (D lub A): na końcu opisu instagram i facebook dodaj „Chcesz pogadać po angielsku? Umów 15-minutową rozmowę: https://tidycal.com/szymon/15-minute-meeting”.
+- Czwartkowy post (D lub A): na końcu opisu instagram i facebook dodaj „Chcesz pogadać po angielsku? Pierwsza 30-minutowa konsultacja jest bezpłatna: https://cal.com/couchandcoach/konsultacja”.
 
 ## 6. Plik danych `dane/WTOREK.json`
 Lista 3 obiektów w kolejności publikacji:
