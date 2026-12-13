@@ -10,8 +10,8 @@ Format nowych wpisów: `data | pozycja | typ | hasło`
 
 ## Stan cyklu
 
-Ostatni wpis w nowym systemie A–F: **2026-12-10 | A | DID YOU KNOW? | HUMAN**
-→ Następny „nowy tydzień” = **tydzień 1 cyklu** (wtorek F → środa E → czwartek D).
+Ostatni wpis w nowym systemie A–F: **2026-12-17 | D | QUOTE OF THE DAY | The best way to predict the future is to invent it.**
+→ Następny „nowy tydzień” = **tydzień 2 cyklu** (wtorek C → środa B → czwartek A).
 
 Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się nowy cykl.
 
@@ -28,6 +28,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - call it a day
 - come a long way
 - dip
+- doomscrolling
 - get into the spirit
 - get the ball rolling
 - heads-up
@@ -36,6 +37,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - I'm on it
 - learn the ropes
 - leftovers
+- look up
 - no big deal
 - no-brainer
 - on repeat
@@ -43,6 +45,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - that works for me
 
 **Cytaty**
+- The best way to predict the future is to invent it. (Alan Kay)
 - A small leak will sink a great ship. (Benjamin Franklin)
 - Small steps every day.
 - Use what you know.
@@ -74,6 +77,9 @@ data | pozycja | typ | hasło
 2026-12-08 | C | IDIOM OF THE DAY | come a long way
 2026-12-09 | B | IDIOM OF THE DAY | get into the spirit
 2026-12-10 | A | DID YOU KNOW? | HUMAN
+2026-12-15 | F | WORD OF THE DAY | doomscrolling
+2026-12-16 | E | WORD OF THE DAY | look up
+2026-12-17 | D | QUOTE OF THE DAY | The best way to predict the future is to invent it.
 
 ---
 
