@@ -10,8 +10,8 @@ Format nowych wpisów: `data | pozycja | typ | hasło`
 
 ## Stan cyklu
 
-Ostatni wpis w nowym systemie A–F: **2026-12-17 | D | QUOTE OF THE DAY | The best way to predict the future is to invent it.**
-→ Następny „nowy tydzień” = **tydzień 2 cyklu** (wtorek C → środa B → czwartek A).
+Ostatni wpis w nowym systemie A–F: **2026-12-24 | A | DID YOU KNOW? | HOLIDAY**
+→ Następny „nowy tydzień” = **tydzień 1 cyklu** (wtorek F → środa E → czwartek D).
 
 Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się nowy cykl.
 
@@ -29,6 +29,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - come a long way
 - dip
 - doomscrolling
+- down to the wire
 - get into the spirit
 - get the ball rolling
 - heads-up
@@ -42,6 +43,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - no-brainer
 - on repeat
 - on the fence
+- take it easy
 - that works for me
 
 **Cytaty**
@@ -58,6 +60,7 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - banany są jagodami, truskawki nie
 - TURKEY – indyk nazwany od Turcji (pomyłka z perliczką; polski „indyk” od Indii)
 - HUMAN – prastary rdzeń znaczył „istota ziemska” (Cambridge Word of the Year 2026)
+- HOLIDAY – AmE vacation vs BrE holiday; „the holidays” = okres świąteczny
 
 ---
 
@@ -80,6 +83,9 @@ data | pozycja | typ | hasło
 2026-12-15 | F | WORD OF THE DAY | doomscrolling
 2026-12-16 | E | WORD OF THE DAY | look up
 2026-12-17 | D | QUOTE OF THE DAY | The best way to predict the future is to invent it.
+2026-12-22 | C | IDIOM OF THE DAY | down to the wire
+2026-12-23 | B | IDIOM OF THE DAY | take it easy
+2026-12-24 | A | DID YOU KNOW? | HOLIDAY
 
 ---
 
