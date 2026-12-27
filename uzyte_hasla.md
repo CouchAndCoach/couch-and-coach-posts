@@ -10,8 +10,8 @@ Format nowych wpisów: `data | pozycja | typ | hasło`
 
 ## Stan cyklu
 
-Ostatni wpis w nowym systemie A–F: **2026-12-24 | A | DID YOU KNOW? | HOLIDAY**
-→ Następny „nowy tydzień” = **tydzień 1 cyklu** (wtorek F → środa E → czwartek D).
+Ostatni wpis w nowym systemie A–F: **2026-12-31 | D | QUOTE OF THE DAY | What we call the beginning is often the end.**
+→ Następny „nowy tydzień” = **tydzień 2 cyklu** (wtorek C → środa B → czwartek A).
 
 Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się nowy cykl.
 
@@ -43,11 +43,14 @@ Po pozycji D zaczyna się tydzień 2 (C → B → A). Po pozycji A zaczyna się 
 - no-brainer
 - on repeat
 - on the fence
+- refund
+- resolution
 - take it easy
 - that works for me
 
 **Cytaty**
 - The best way to predict the future is to invent it. (Alan Kay)
+- What we call the beginning is often the end. (T.S. Eliot)
 - A small leak will sink a great ship. (Benjamin Franklin)
 - Small steps every day.
 - Use what you know.
@@ -86,6 +89,9 @@ data | pozycja | typ | hasło
 2026-12-22 | C | IDIOM OF THE DAY | down to the wire
 2026-12-23 | B | IDIOM OF THE DAY | take it easy
 2026-12-24 | A | DID YOU KNOW? | HOLIDAY
+2026-12-29 | F | WORD OF THE DAY | refund
+2026-12-30 | E | WORD OF THE DAY | resolution
+2026-12-31 | D | QUOTE OF THE DAY | What we call the beginning is often the end.
 
 ---
 
